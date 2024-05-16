@@ -3,3 +3,4 @@ Welcome to Luke Running's Pokemon Project
 | Day |  Title |
 |-----|--------|
 |  0  | [Table Of Contents]()  |
+|  1  | [Day 1: Thursday May 16th]()  |
