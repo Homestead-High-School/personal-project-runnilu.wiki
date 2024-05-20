@@ -1,0 +1,1 @@
+Wrote the encounter methods and continued to expand the dialogue within the main game
