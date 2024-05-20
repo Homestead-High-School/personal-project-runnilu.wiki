@@ -4,3 +4,4 @@ Welcome to Luke Running's Pokemon Project
 |-----|--------|
 |  0  | [Table Of Contents]()  |
 |  1  | [Day 1: Thursday May 16th]()  |
+|  2  | [Day 2: Monday May 20th]()  |
