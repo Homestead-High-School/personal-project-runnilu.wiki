@@ -1,0 +1,1 @@
+Finished the getEncounter and pokemonCatcher methods and implemented them in the main method
