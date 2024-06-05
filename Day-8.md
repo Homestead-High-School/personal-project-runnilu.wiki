@@ -1,0 +1,1 @@
+Switched the Pokedex and Encounter methods into the same class
