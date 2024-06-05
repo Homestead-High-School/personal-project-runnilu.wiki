@@ -1,0 +1,1 @@
+Finished writing the script output and began to make the input responses
